@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!--sirve para qeu acepte tildes emogis y simbolos especiales-->
+    <meta charset="UTF-8">
+    <!--con esto sirve para que se pueda ver bien el celular-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master - Mi Gestor de Tareas</title>
+</head>
+<body>
+
+    <h1>Welcome to Task Master - Mi Gestor de Tareas</h1>
+    <p>Organiza tus tareas con inteligencia.</p>
+
+    <!--Siempre que recojas datos → usa <form>.-->
+    <form>
+        <label for="prioridad">Prioridad:</label>
+        <select name="prioridad" id="prioridad">
+            <option value="baja">Baja</option>
+            <option value="media">Media</option>
+            <option value="alta">Alta</option>
+        </select>
+
+        <button type="button">Agregar Tarea</button>
+    </form>
+
+    <div id="lista-tareas"></div>
+    
+</body>
+</html>

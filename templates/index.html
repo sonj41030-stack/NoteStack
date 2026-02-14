@@ -14,8 +14,14 @@
     <p>Organiza tus tareas con inteligencia.</p>
 
     <!--Siempre que recojas datos → usa <form>.-->
-    <form>
+        <!--Le dice al formulario que envíe los datos a la ruta principal de Python-->
+        <!--Es la forma segura de enviar datos.-->
+    <form action="/" method="POST">
+
         <!--el label hace que se priorice el campo de entrada asociado -->
+        <label for="tarea">Nombre de la Tarea:</label>
+        <input type="text" name="tarea" id="tarea"  placeholder="Ej.Comprar leche" required>
+
         <label for="prioridad">Prioridad:</label>
      <!--el select es un menú desplegable, el name es para identificar el dato que se va a enviar al servidor, el id es para asociarlo con el label -->
         <select name="prioridad" id="prioridad">
@@ -24,7 +30,7 @@
             <option value="alta">Alta</option>
         </select>
 
-        <button type="button">Agregar Tarea</button>
+        <button type="submit">Agregar Tarea</button>
     </form>
 
     <div id="lista-tareas"></div>

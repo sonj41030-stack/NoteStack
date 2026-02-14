@@ -1,12 +1,14 @@
 print("Welcome to the python world of programing!")
 
-def add(a,b):
-    if a > 18 :
-        print("you are an adult")
-    elif b < 18:
-        print("you are a children")
-    
+#funcion para procesar la tarea y su prioridad
+def procesar_tarea(nombre_tarea, prioridad):
+    #logica para añadir emojis segun la prioridad
+    if prioridad == "alta":
+        resultado = f"🚨 URGENTE:{nombre_tarea.upper()}"
+    elif prioridad == "media":
+        resultado = f"🟢 NORMAL {nombre_tarea.lower()}"
     else:
-        print("nesecitan escribir solamente su edad")
+        resultado = f"☕BAJA {nombre_tarea.lower()}"
 
-    return a+b
+    return resultado
+

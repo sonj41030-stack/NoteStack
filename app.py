@@ -11,4 +11,3 @@ def procesar_tarea(nombre_tarea, prioridad):
         resultado = f"☕BAJA {nombre_tarea.lower()}"
 
     return resultado
-

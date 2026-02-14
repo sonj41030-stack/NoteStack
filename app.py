@@ -1,13 +1,21 @@
-print("Welcome to the python world of programing!")
+from flask import Flask, render_template, request
 
-#funcion para procesar la tarea y su prioridad
+app = Flask(__name__)
+
+# Tu lógica de negocio (Cerebro)
 def procesar_tarea(nombre_tarea, prioridad):
-    #logica para añadir emojis segun la prioridad
     if prioridad == "alta":
-        resultado = f"🚨 URGENTE:{nombre_tarea.upper()}"
+        return f"🚨 URGENTE: {nombre_tarea.upper()}"
     elif prioridad == "media":
-        resultado = f"🟢 NORMAL {nombre_tarea.lower()}"
+        return f"🟢 NORMAL: {nombre_tarea}"
     else:
-        resultado = f"☕BAJA {nombre_tarea.lower()}"
+        return f"☕ BAJA: {nombre_tarea.lower()}"
 
-    return resultado
+# La "Ruta" principal (El puente)
+@app.route('/')
+def home():
+    # Esto le dice a Flask que muestre tu archivo HTML
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(debug=True)

@@ -12,10 +12,17 @@ def procesar_tarea(nombre_tarea, prioridad):
         return f"☕ BAJA: {nombre_tarea.lower()}"
 
 # La "Ruta" principal (El puente)
-@app.route('/')
+@app.route('/',methods=['GET', 'POST'])
+
 def home():
+    if request.method == 'POST':
+        nombre = request.form.get['tarea']
+        prioridad = request.form.get('prioridad')
+        resultado = procesar_tarea(nombre, prioridad)
+        return render_template('index.html', resultado=resultado)
+    
     # Esto le dice a Flask que muestre tu archivo HTML
-    return render_template('index.html')
+    return render_template('index.html',resultado=resultado)
 
 if __name__ == '__main__':
     app.run(debug=True)

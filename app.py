@@ -12,7 +12,7 @@ def procesar_tarea(nombre_tarea, prioridad):
         return f"☕ BAJA: {nombre_tarea.lower()}"
 
 # La "Ruta" principal (El puente)
-@app.route('/',methods=['GET', 'POST'])
+@app.route('/', methods=['GET', 'POST'])
 
 def home():
     resultado = None

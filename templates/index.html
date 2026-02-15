@@ -33,6 +33,11 @@
         <button type="submit">Agregar Tarea</button>
     </form>
 
+    {% if resultado %}
+        <h2 style="color: blue;">Resultado:</h2>
+        <p><strong>{{ resultado }}</strong></p>
+        {% endif %}
+
     <div id="lista-tareas"></div>
     
 </body>

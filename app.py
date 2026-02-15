@@ -15,6 +15,7 @@ def procesar_tarea(nombre_tarea, prioridad):
 @app.route('/',methods=['GET', 'POST'])
 
 def home():
+    resultado = None
     if request.method == 'POST':
         nombre = request.form.get['tarea']
         prioridad = request.form.get('prioridad')

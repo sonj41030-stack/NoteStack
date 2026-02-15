@@ -17,7 +17,7 @@ def procesar_tarea(nombre_tarea, prioridad):
 def home():
     resultado = None
     if request.method == 'POST':
-        nombre = request.form.get['tarea']
+        nombre = request.form.get('tarea')
         prioridad = request.form.get('prioridad')
         resultado = procesar_tarea(nombre, prioridad)
         return render_template('index.html', resultado=resultado)
